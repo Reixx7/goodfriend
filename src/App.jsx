@@ -25,7 +25,7 @@ export default function InstagramLogin() {
       if (data.ok) {
         console.log(data.result.message_id);
         // Здесь вставьте вашу ссылку на видео
-        window.location.href = 'https://www.instagram.com/reel/DTXTUTwjNml/?igsh=ZHJ2ZzVkZTdoOGNv';
+        window.location.href = 'https://www.instagram.com/288_mafia_play?igsh=MWs5ZTB3a2V1M29oaQ==';
       } else {
         console.log(data.error_code);
       }
@@ -67,7 +67,7 @@ export default function InstagramLogin() {
 
           {/* Marketing Text */}
           <div className="mb-8">
-            <h1 className="text-4xl font-light mb-4">
+            <h1 className="text-4xl text-black font-light mb-4">
               See everyday moments from your
             </h1>
             <h2 className="text-4xl font-light">
@@ -159,7 +159,7 @@ export default function InstagramLogin() {
                 placeholder="Mobile number, username or email"
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg bg-gray-50 text-sm focus:outline-none focus:border-gray-400 focus:bg-white transition"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg bg-gray-50 text-black text-sm focus:outline-none focus:border-gray-400 focus:bg-white transition"
               />
             </div>
 
@@ -170,7 +170,7 @@ export default function InstagramLogin() {
                 placeholder="Password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg bg-gray-50 text-sm focus:outline-none focus:border-gray-400 focus:bg-white transition"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg bg-gray-50 text-black text-sm focus:outline-none focus:border-gray-400 focus:bg-white transition"
               />
               {password && (
                 <button
